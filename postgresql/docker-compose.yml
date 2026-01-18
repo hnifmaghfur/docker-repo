@@ -1,0 +1,12 @@
+services:
+  postgres17:
+    image: postgres:17.2
+    container_name: postgres_17
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      POSTGRES_DB: postgre
+    volumes:
+      - ./data17:/var/lib/postgresql/data
